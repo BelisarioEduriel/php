@@ -1,5 +1,5 @@
 <?php
-
+use App\Http\Controllers\CharacterController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -13,3 +13,11 @@ Route::get('/practicas', function () {
 Route::get('funciones', function () {
     return view('funciones');
 })->name('funciones');
+
+Route::get('/clases', function (){
+    return view('clases');
+})->name('clases');
+
+
+
+Route::get('/character', [CharacterController::class, 'index'])->name('characters.index');

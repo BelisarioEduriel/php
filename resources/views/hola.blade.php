@@ -15,10 +15,25 @@
         <p class="mt-4 text-gray-500 text-center text-lg">
             Empezando mis prácticas en <span class="font-semibold">Laravel</span>.
         </p>
-        
+
         <div class="mt-6 flex justify-center">
             <button class="px-6 py-2 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition-colors">
                 <a href="{{ route('practicas') }}" class="block"> Ir a Practicas </a>
+            </button>
+        </div>
+        <div class="mt-6 flex justify-center">
+            <button class="px-6 py-2 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition-colors">
+                <a href="{{ route('clases') }}" class="block"> Ir a Clases </a>
+            </button>
+        </div>
+        <div class="mt-6 flex justify-center">
+            <button class="px-6 py-2 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition-colors">
+                <a href="{{ route('funciones') }}" class="block"> Ir a Funciones </a>
+            </button>
+        </div>
+        <div class="mt-6 flex justify-center">
+            <button class="px-6 py-2 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition-colors">
+                <a href="{{ route('characters.index') }}" class="block"> Ir a Rick and Morty </a>
             </button>
         </div>
     </div>

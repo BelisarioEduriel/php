@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitectura de Clases en Laravel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 min-h-screen flex items-center justify-center p-6 text-slate-300">
+
+    <div class="max-w-2xl w-full bg-slate-900 rounded-3xl shadow-2xl overflow-hidden border border-slate-800">
+
+        <div class="bg-slate-800 px-6 py-4 flex items-center justify-between border-b border-slate-700">
+            <div class="flex gap-2">
+                <div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+                <div class="w-3 h-3 rounded-full bg-amber-500/50"></div>
+                <div class="w-3 h-3 rounded-full bg-emerald-500/50"></div>
+            </div>
+            <span class="text-xs font-mono text-indigo-400 uppercase tracking-widest">ClassArchitecture.php</span>
+        </div>
+
+        <div class="p-8">
+            <h1 class="text-3xl font-bold text-white mb-2">
+                Manejo de <span class="text-indigo-500 font-mono italic underline decoration-indigo-800">Clases</span>
+            </h1>
+            <p class="text-slate-500 mb-8">
+                Estructurando lógica desacoplada y escalable con el Service Container.
+            </p>
+
+            <div class="space-y-4 font-mono text-sm">
+
+                <div class="group p-5 bg-slate-950/50 rounded-2xl border border-slate-800 hover:border-indigo-500/50 transition-all duration-300">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-purple-400">class <span class="text-yellow-400">PaymentService</span></span>
+                        <span class="text-[10px] bg-indigo-900/30 text-indigo-400 px-2 py-0.5 rounded-full border border-indigo-800/50">Service</span>
+                    </div>
+                    <p class="text-slate-600 text-xs italic">// Centraliza la lógica de negocio compleja</p>
+                </div>
+
+                <div class="group p-5 bg-slate-950/50 rounded-2xl border border-slate-800 hover:border-emerald-500/50 transition-all duration-300">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-purple-400">class <span class="text-emerald-400">CreateUserAction</span></span>
+                        <span class="text-[10px] bg-emerald-900/30 text-emerald-400 px-2 py-0.5 rounded-full border border-emerald-800/50">Action</span>
+                    </div>
+                    <p class="text-slate-600 text-xs italic">// Tareas de responsabilidad única (Single Action)</p>
+                </div>
+
+                <div class="group p-5 bg-slate-950/50 rounded-2xl border border-slate-800 hover:border-amber-500/50 transition-all duration-300">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-purple-400">class <span class="text-amber-400">Order</span> extends Model</span>
+                        <span class="text-[10px] bg-amber-900/30 text-amber-400 px-2 py-0.5 rounded-full border border-amber-800/50">Eloquent</span>
+                    </div>
+                    <p class="text-slate-600 text-xs italic">// Representación de datos y relaciones</p>
+                </div>
+
+            </div>
+
+            <div class="mt-10 flex flex-col sm:flex-row gap-4">
+                <button class="flex-1 px-6 py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl transition-all shadow-lg shadow-indigo-900/40 active:scale-95">
+                    Volver a Arquitectura
+                </button>
+                <button class="flex-1 px-6 py-3 bg-slate-800 hover:bg-slate-700 text-indigo-300 font-bold rounded-xl transition-all border border-slate-700">
+                    <a href="https://laravel.com/docs/11.x/container" target="_blank" class="block">Inyección de Dependencias</a>
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
