@@ -1,5 +1,6 @@
 <?php
 use App\Http\Controllers\CharacterController;
+use App\Http\Controllers\PokemonController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -21,3 +22,4 @@ Route::get('/clases', function (){
 
 
 Route::get('/character', [CharacterController::class, 'index'])->name('characters.index');
+Route::get('/pokemon', [PokemonController::class, 'index'])->name('pokemon.index');

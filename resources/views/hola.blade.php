@@ -36,6 +36,11 @@
                 <a href="{{ route('characters.index') }}" class="block"> Ir a Rick and Morty </a>
             </button>
         </div>
+        <div class="mt-6 flex justify-center">
+            <button class="px-6 py-2 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition-colors">
+                <a href="{{ route('pokemon.index') }}" class="block"> Ir a Poke API </a>
+            </button>
+        </div>
     </div>
 
 </body>
