@@ -5,6 +5,16 @@
     <meta charset="UTF-8">
     <title>Rick and Morty Characters</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <div class="flex items-center justify-start p-4">
+        <a href="{{ route('hola') }}"
+            class="inline-flex items-center px-4 py-2 bg-indigo-600 border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-indigo-700 active:bg-indigo-900 focus:outline-none focus:border-indigo-900 focus:ring ring-indigo-300 disabled:opacity-25 transition ease-in-out duration-150">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+            </svg>
+            Regresar al inicio
+        </a>
+    </div>
+
 </head>
 
 <body class="bg-gray-100 p-8">
@@ -31,7 +41,8 @@
                 Filtrar
             </button>
 
-            <a href="{{ route('characters.index') }}" class="bg-blue-600 text-white px-6 py-2 rounded-md hover:bg-blue-700 transition">Limpiar</a>
+            <a href="{{ route('characters.index') }}"
+                class="bg-blue-600 text-white px-6 py-2 rounded-md hover:bg-blue-700 transition">Limpiar</a>
         </form>
     </div>
 

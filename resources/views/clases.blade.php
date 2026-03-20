@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arquitectura de Clases en Laravel</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
+
 <body class="bg-slate-950 min-h-screen flex items-center justify-center p-6 text-slate-300">
 
     <div class="max-w-2xl w-full bg-slate-900 rounded-3xl shadow-2xl overflow-hidden border border-slate-800">
@@ -29,26 +31,34 @@
 
             <div class="space-y-4 font-mono text-sm">
 
-                <div class="group p-5 bg-slate-950/50 rounded-2xl border border-slate-800 hover:border-indigo-500/50 transition-all duration-300">
+                <div
+                    class="group p-5 bg-slate-950/50 rounded-2xl border border-slate-800 hover:border-indigo-500/50 transition-all duration-300">
                     <div class="flex justify-between items-start mb-2">
                         <span class="text-purple-400">class <span class="text-yellow-400">PaymentService</span></span>
-                        <span class="text-[10px] bg-indigo-900/30 text-indigo-400 px-2 py-0.5 rounded-full border border-indigo-800/50">Service</span>
+                        <span
+                            class="text-[10px] bg-indigo-900/30 text-indigo-400 px-2 py-0.5 rounded-full border border-indigo-800/50">Service</span>
                     </div>
                     <p class="text-slate-600 text-xs italic">// Centraliza la lógica de negocio compleja</p>
                 </div>
 
-                <div class="group p-5 bg-slate-950/50 rounded-2xl border border-slate-800 hover:border-emerald-500/50 transition-all duration-300">
+                <div
+                    class="group p-5 bg-slate-950/50 rounded-2xl border border-slate-800 hover:border-emerald-500/50 transition-all duration-300">
                     <div class="flex justify-between items-start mb-2">
-                        <span class="text-purple-400">class <span class="text-emerald-400">CreateUserAction</span></span>
-                        <span class="text-[10px] bg-emerald-900/30 text-emerald-400 px-2 py-0.5 rounded-full border border-emerald-800/50">Action</span>
+                        <span class="text-purple-400">class <span
+                                class="text-emerald-400">CreateUserAction</span></span>
+                        <span
+                            class="text-[10px] bg-emerald-900/30 text-emerald-400 px-2 py-0.5 rounded-full border border-emerald-800/50">Action</span>
                     </div>
                     <p class="text-slate-600 text-xs italic">// Tareas de responsabilidad única (Single Action)</p>
                 </div>
 
-                <div class="group p-5 bg-slate-950/50 rounded-2xl border border-slate-800 hover:border-amber-500/50 transition-all duration-300">
+                <div
+                    class="group p-5 bg-slate-950/50 rounded-2xl border border-slate-800 hover:border-amber-500/50 transition-all duration-300">
                     <div class="flex justify-between items-start mb-2">
-                        <span class="text-purple-400">class <span class="text-amber-400">Order</span> extends Model</span>
-                        <span class="text-[10px] bg-amber-900/30 text-amber-400 px-2 py-0.5 rounded-full border border-amber-800/50">Eloquent</span>
+                        <span class="text-purple-400">class <span class="text-amber-400">Order</span> extends
+                            Model</span>
+                        <span
+                            class="text-[10px] bg-amber-900/30 text-amber-400 px-2 py-0.5 rounded-full border border-amber-800/50">Eloquent</span>
                     </div>
                     <p class="text-slate-600 text-xs italic">// Representación de datos y relaciones</p>
                 </div>
@@ -56,16 +66,31 @@
             </div>
 
             <div class="mt-10 flex flex-col sm:flex-row gap-4">
-                <button class="flex-1 px-6 py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl transition-all shadow-lg shadow-indigo-900/40 active:scale-95">
+                <button
+                    class="flex-1 px-6 py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl transition-all shadow-lg shadow-indigo-900/40 active:scale-95">
                     Volver a Arquitectura
                 </button>
-                <button class="flex-1 px-6 py-3 bg-slate-800 hover:bg-slate-700 text-indigo-300 font-bold rounded-xl transition-all border border-slate-700">
-                    <a href="https://laravel.com/docs/11.x/container" target="_blank" class="block">Inyección de Dependencias</a>
+                <button
+                    class="flex-1 px-6 py-3 bg-slate-800 hover:bg-slate-700 text-indigo-300 font-bold rounded-xl transition-all border border-slate-700">
+                    <a href="https://laravel.com/docs/11.x/container" target="_blank" class="block">Inyección de
+                        Dependencias</a>
                 </button>
             </div>
+            <div class="flex items-center justify-start p-4">
+                <a href="{{ route('hola') }}"
+                    class="inline-flex items-center px-4 py-2 bg-indigo-600 border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-indigo-700 active:bg-indigo-900 focus:outline-none focus:border-indigo-900 focus:ring ring-indigo-300 disabled:opacity-25 transition ease-in-out duration-150">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+                    </svg>
+                    Regresar al inicio
+                </a>
+            </div>
+
         </div>
 
     </div>
 
 </body>
+
 </html>
